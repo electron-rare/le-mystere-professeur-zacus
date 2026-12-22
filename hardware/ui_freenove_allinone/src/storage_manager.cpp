@@ -62,7 +62,7 @@ constexpr EmbeddedStoryAsset kEmbeddedStoryAssets[] = {
     {"/story/apps/APP_LA.json", R"JSON({"id":"APP_LA","app":"LA_DETECTOR","config":{"unlock_event":"UNLOCK","timeout_ms":30000}})JSON"},
     {"/story/apps/APP_MEDIA.json", R"JSON({"id":"APP_MEDIA","app":"MEDIA_STACK","config":{"music_dir":"/music","picture_dir":"/picture","record_dir":"/recorder","record_max_seconds":30,"auto_stop_record_on_step_change":true}})JSON"},
     {"/story/apps/APP_SCREEN.json", R"JSON({"id":"APP_SCREEN","app":"SCREEN_SCENE","config":{"renderer":"lvgl_fx","mode":"effect_first","show_title":false,"show_symbol":true}})JSON"},
-    {"/story/apps/APP_WIFI.json", R"JSON({"id":"APP_WIFI","app":"WIFI_STACK","config":{"hostname":"zacus-freenove","local_ssid":"Les cils","local_password":"mascarade","ap_policy":"if_no_known_wifi","pause_local_retry_when_ap_client":true,"local_retry_ms":15000,"test_ssid":"Les cils","test_password":"mascarade","ap_default_ssid":"Freenove-Setup","ap_default_password":"mascarade"}})JSON"},
+    {"/story/apps/APP_WIFI.json", R"JSON({"id":"APP_WIFI","app":"WIFI_STACK","config":{"hostname":"zacus-freenove","local_ssid":"","local_password":"","ap_policy":"if_no_known_wifi","pause_local_retry_when_ap_client":true,"local_retry_ms":15000,"test_ssid":"","test_password":"","ap_default_ssid":"Freenove-Setup","ap_default_password":"zacus-setup-42"}})JSON"},
     {"/story/audio/PACK_BOOT_RADIO.json", R"JSON({"id":"PACK_BOOT_RADIO","file":"/music/boot_radio.mp3","volume":100})JSON"},
     {"/story/audio/PACK_MORSE_HINT.json", R"JSON({"id":"PACK_MORSE_HINT","file":"/music/morse_hint.mp3","volume":100})JSON"},
     {"/story/audio/PACK_SONAR_HINT.json", R"JSON({"id":"PACK_SONAR_HINT","file":"/music/sonar_hint.mp3","volume":100})JSON"},

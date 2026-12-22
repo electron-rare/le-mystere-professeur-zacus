@@ -2947,7 +2947,7 @@
 
 - Exigence appliquée: l'AP ne sert qu'en fallback si la carte n'est pas sur le WiFi local (`Les cils`).
 - Runtime modifié:
-  - boot auto-connect vers `Les cils`/`mascarade`
+  - boot auto-connect vers `Les cils`/`<redacted>`
   - AP fallback auto uniquement en absence de connexion STA (et stop auto quand STA connecté)
 - commandes série enrichies: `WIFI_CONNECT`, `WIFI_DISCONNECT`, `ESPNOW_PEER_ADD/DEL/LIST`, `ESPNOW_SEND <text|json>` (broadcast)
   - bridge ESP-NOW -> events scénario durci (texte + JSON `cmd/raw/event/event_type/event_name`)
@@ -3015,7 +3015,7 @@
     - `SC_LIST`, `SC_LOAD`, `SC_REVALIDATE_ALL`, `SC_EVENT_RAW`
   - credentials test appliqués:
     - SSID test/AP par défaut: `Les cils`
-    - mot de passe: `mascarade`
+    - mot de passe: `<redacted>`
 - Revalidation transitions via ScenarioSnapshot:
   - `SC_REVALIDATE` couvre events + hardware probes + vérifs ciblées step2:
     - `SC_REVALIDATE_STEP2 event=timer ... changed=1`
